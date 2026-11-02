@@ -4,43 +4,43 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInite8fad5aee50765a5852c67a9108c3749
+class ComposerStaticInit1ae145517f6824f21867c4f10cd25faf
 {
     public static $prefixLengthsPsr4 = array (
-        'i' =>
+        'i' => 
         array (
             'iio\\libmergepdf\\' => 16,
         ),
-        'P' =>
+        'P' => 
         array (
             'Packlink\\WooCommerce\\' => 21,
             'Packlink\\BusinessLogic\\' => 23,
             'Packlink\\Brands\\' => 16,
         ),
-        'L' =>
+        'L' => 
         array (
             'Logeecom\\Infrastructure\\' => 24,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'iio\\libmergepdf\\' =>
+        'iio\\libmergepdf\\' => 
         array (
             0 => __DIR__ . '/..' . '/iio/libmergepdf/src',
         ),
-        'Packlink\\WooCommerce\\' =>
+        'Packlink\\WooCommerce\\' => 
         array (
             0 => __DIR__ . '/../..' . '/',
         ),
-        'Packlink\\BusinessLogic\\' =>
+        'Packlink\\BusinessLogic\\' => 
         array (
             0 => __DIR__ . '/..' . '/packlink/integration-core/src/BusinessLogic',
         ),
-        'Packlink\\Brands\\' =>
+        'Packlink\\Brands\\' => 
         array (
             0 => __DIR__ . '/..' . '/packlink/integration-core/src/Brands',
         ),
-        'Logeecom\\Infrastructure\\' =>
+        'Logeecom\\Infrastructure\\' => 
         array (
             0 => __DIR__ . '/..' . '/packlink/integration-core/src/Infrastructure',
         ),
@@ -62,9 +62,9 @@ class ComposerStaticInite8fad5aee50765a5852c67a9108c3749
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInite8fad5aee50765a5852c67a9108c3749::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInite8fad5aee50765a5852c67a9108c3749::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInite8fad5aee50765a5852c67a9108c3749::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit1ae145517f6824f21867c4f10cd25faf::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit1ae145517f6824f21867c4f10cd25faf::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit1ae145517f6824f21867c4f10cd25faf::$classMap;
 
         }, null, ClassLoader::class);
     }
