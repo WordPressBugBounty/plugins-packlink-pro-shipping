@@ -59,17 +59,17 @@
         },
         {
             "name": "packlink/integration-core",
-            "version": "v4.5.0",
-            "version_normalized": "4.5.0.0",
+            "version": "v4.6.0",
+            "version_normalized": "4.6.0.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:packlink-dev/ecommerce_module_core.git",
-                "reference": "7abf576f22459bd8029a1b3937c96a76e5fc3056"
+                "reference": "2be47d3a320be6aab04d29937ae15869e217bbc9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/packlink-dev/ecommerce_module_core/zipball/7abf576f22459bd8029a1b3937c96a76e5fc3056",
-                "reference": "7abf576f22459bd8029a1b3937c96a76e5fc3056",
+                "url": "https://api.github.com/repos/packlink-dev/ecommerce_module_core/zipball/2be47d3a320be6aab04d29937ae15869e217bbc9",
+                "reference": "2be47d3a320be6aab04d29937ae15869e217bbc9",
                 "shasum": ""
             },
             "require": {
@@ -81,7 +81,7 @@
                 "leafo/scssphp": "0.0.12",
                 "phpunit/phpunit": "^4.8 || ^9.6 || ^11.0"
             },
-            "time": "2026-12-03T11:59:47+00:00",
+            "time": "2026-12-11T14:59:12+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {

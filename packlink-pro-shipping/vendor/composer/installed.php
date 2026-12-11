@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'packlink/woocommerce',
-        'pretty_version' => '4.4.10',
-        'version' => '4.4.10.0',
+        'pretty_version' => '4.5.0',
+        'version' => '4.5.0.0',
         'reference' => null,
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
@@ -20,17 +20,17 @@
             'dev_requirement' => false,
         ),
         'packlink/integration-core' => array(
-            'pretty_version' => 'v4.5.0',
-            'version' => '4.5.0.0',
-            'reference' => '7abf576f22459bd8029a1b3937c96a76e5fc3056',
+            'pretty_version' => 'v4.6.0',
+            'version' => '4.6.0.0',
+            'reference' => '2be47d3a320be6aab04d29937ae15869e217bbc9',
             'type' => 'library',
             'install_path' => __DIR__ . '/../packlink/integration-core',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'packlink/woocommerce' => array(
-            'pretty_version' => '4.4.10',
-            'version' => '4.4.10.0',
+            'pretty_version' => '4.5.0',
+            'version' => '4.5.0.0',
             'reference' => null,
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
